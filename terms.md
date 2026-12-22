@@ -69,5 +69,10 @@ If these terms change, I will post the new version here and update the date at t
 
 For questions, complaints or claims:
 
-Kaushik Murali
-info@kaushikmurali.com
+Kaushik Murali  
+5th main road, BEML Layout  
+Basaveshwaranagar  
+Bangalore 560079  
+Karnataka, India  
+Phone: +91 9986937377  
+Email: info@kaushikmurali.com
