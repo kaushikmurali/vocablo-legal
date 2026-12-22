@@ -6,7 +6,7 @@ Vocablo is an iPhone app for building your Spanish vocabulary. It is made by Kau
 
 ## In short
 
-- There are no ads, no tracking and no analytics tools in the app. I don't sell your data.
+- There are no ads, and the app doesn't track you across other apps or websites. I don't sell your data.
 - I never ask for your name or email.
 - Your saved words live on your iPhone and, if iCloud sync is on, in your own iCloud. I can't see them there.
 - To create a card, the word goes to my server and to OpenAI.
@@ -21,7 +21,7 @@ Vocablo is an iPhone app for building your Spanish vocabulary. It is made by Kau
 
 **Usage and security.** My server stores how many words you have used each month, records of your requests, and device verification keys from Apple's App Attest service. These keep your allowance correct and prevent abuse. Your IP address is used to deliver and limit requests. My server does not save it to your account.
 
-**Purchases.** Apple handles payment, and I never see your card details. RevenueCat manages subscriptions for me. It receives your random customer ID, purchase history, and basic technical information such as your IP address, from which it can work out your country. Your words are not sent to RevenueCat.
+**Purchases.** Apple handles payment, and I never see your card details. RevenueCat manages subscriptions for me. It receives your random customer ID, purchase history, a device identifier that Apple gives to my apps only (not the advertising identifier), and basic technical information such as your IP address, from which it can work out your country. When you open "Manage subscription", RevenueCat also records that you opened it and any answer you give to a survey there. Your words are not sent to RevenueCat.
 
 **Messages.** If you email me, I receive your email address and whatever you write, and use them to reply.
 
