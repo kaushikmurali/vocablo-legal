@@ -9,13 +9,15 @@ Vocablo is an iPhone app for building your Spanish vocabulary. It is made by Kau
 - There are no ads, and the app doesn't track you across other apps or websites. I don't sell your data.
 - I never ask for your name or email.
 - Your saved words live on your iPhone and, if iCloud sync is on, in your own iCloud. I can't see them there.
-- To create a card, the word goes to my server and to OpenAI.
+- To create a card, the word goes to my server and to OpenAI. The app asks before it sends words you type.
 
 ## What the app uses, and why
 
 **Your words and reviews.** Your saved words, examples, review history, recent searches and settings are stored on your iPhone. If "Sync with iCloud" is on, your words and review history are also stored in your private iCloud database so they appear on your other devices. You can turn sync off in Settings.
 
 **Words sent to create cards.** When you look up or add a word, refresh a card, or get new words in the app, the word or phrase is sent to my server. If you wrote your own English meaning, that may be sent too. My server passes them to OpenAI, which returns the translation, notes and examples. Your account ID is not included in what is sent to OpenAI. Please don't type personal information into word fields.
+
+The app asks for your permission before it sends words you type to OpenAI. You can change your choice in Settings, under "Privacy and terms". If you say no, you can still practise your saved words. The app's daily new words come from its own list, not from anything you typed, and are still looked up through OpenAI.
 
 **Your account.** If you are signed in to iCloud, the app creates an account automatically when you open it. Apple confirms your iCloud account to my server using a temporary token. My server stores a scrambled version of the iCloud identifier and a random customer ID. It does not store your name, email or Apple password.
 
@@ -42,14 +44,17 @@ I may also share data if the law requires it. These companies may process data o
 
 - **On your iPhone and in iCloud:** until you delete it. Deleting the app does not delete the copy in iCloud. You can delete that in your iPhone's iCloud storage settings.
 - **Words and results on my server:** about 30 days, then deleted automatically.
-- **Account, usage, security and request records on my server:** while your account exists. These don't contain your words after the 30 days above.
-- **Purchase records:** as long as Apple and RevenueCat need them to run your subscription and meet legal duties.
+- **Account, usage, security and request records on my server:** until you delete your account. These don't contain your words after the 30 days above.
+- **After you delete your account:** this month's word count and a technical number used for sign-in, under a scrambled code made from your iCloud identifier, until the 1st of next month (UTC). This stops the free allowance being claimed again. If you start again before then, the count carries over to your new account.
+- **Purchase records:** RevenueCat's customer record is deleted with your account. Apple keeps its own purchase records under its privacy policy.
 
 ## Your choices and rights
 
 You can edit or delete any word in the app, and turn off iCloud sync in Settings.
 
-To ask for a copy of your data, or to have your account and server data deleted, email info@kaushikmurali.com. Because your account isn't linked to your name or email, I may ask for details that help me find it. Deleting your account does not cancel a subscription. Cancel that in your App Store settings.
+To delete your account, open Settings and tap "Delete account". This deletes your words and practice history from your iPhone and iCloud, along with your account and its data on my server, except the small record described above. It can't be undone. It does not cancel Vocablo Pro, so cancel that in your App Store settings too or you'll keep being charged.
+
+To ask for a copy of your data, email info@kaushikmurali.com. Because your account isn't linked to your name or email, I may ask for details that help me find it.
 
 Depending on where you live, you may also have the right to correct your data, or to object to or limit how it is used, and to complain to your local data protection authority.
 
