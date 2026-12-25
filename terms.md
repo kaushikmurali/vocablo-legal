@@ -1,6 +1,6 @@
 # Terms & Conditions
 
-Effective 22 December 2026
+Effective 25 December 2026
 
 These terms are an agreement between you and Kaushik Murali ("I", "me") for the Vocablo app. By using Vocablo, you agree to them. If you don't agree, please don't use the app.
 
@@ -14,7 +14,7 @@ The app, its design and its name belong to me. The words you add are yours.
 
 ## Translations and examples
 
-Translations, notes and examples are created with AI and can be wrong. Check anything important with another source. Don't rely on them for legal, medical or other serious matters.
+Translations, notes and examples are generated automatically and can be wrong. Check anything important with another source. Don't rely on them for legal, medical or other serious matters.
 
 Creating cards needs an internet connection and an iCloud account.
 
